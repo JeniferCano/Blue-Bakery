@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABLAS, COLSPAN Y ROWSPAN</title>
+</head>
+<center>
+    <h1><strong>TABLAS</strong></h1>
+</center>
+
+<body style="background-color:rgba(192, 243, 255, 0.62);">
+</body>
+<!--tr filas--> 
+<!--para dividir la fila (cortarlas) utilizo th, para la cabeza de la tabla-->
+<!--td para hacer Columnas del cuerpo de la tabla-->
+
+<!--width es el ancho de la tabla, dentro de la etiq <table -->
+<table border="3">
+    <caption>PRODUCTOS</caption>
+    <thead>
+        <tr>
+            <!--FILAS-->
+            <th style="background-color: rgb(95, 183, 55);">ITEM</th>
+            <th style="background-color: blueviolet;">FOTO</th>
+            <th style="background-color:rgb(212, 25, 25);">PRECIO</th>
+        </tr>
+    </thead>
+    <tbody align="center">
+        <tr>
+            <td style="padding:100px;"> producto 1</td>
+            <td><img src="imagenes/galletas/galleta red velvet.jpeg" width="250" height="250"></td>
+            <td width="150">8.000 $</td>
+        </tr>
+        <tr>
+            <td style="padding: 100px;">producto 2</td>
+            <td><img src="imagenes/galletas/trio galleta empacadas.jpeg" width="250" height="250"> </td>
+            <td>24.000 $</td>
+        </tr>
+        <tr>
+            <td style="padding: 100px;">producto 3</td>
+            <td><img src="imagenes/galletas/trio de galleta.jpeg" width="250" height="250"> </td>
+            <td>24.000 $</td>
+        </tr>
+    </tbody>
+</table>
+<br>
+<hr>
+
+<table border="3">
+    <caption>ROWSPAN</caption>
+    <thead>
+        <tr>
+            <!--FILAS-->
+            <th>DESCRIPCION</th>
+            <th style="background-color: rgb(95, 183, 55);">ITEM</th>
+            <th style="background-color: blueviolet;">FOTO</th>
+            <th style="background-color:rgb(212, 25, 25);">PRECIO</th>
+        </tr>
+    </thead>
+    <tbody align="center">
+        <tr>
+            <td rowspan="2"> ROWSPAN</td>
+            <td style="padding:100px;"> producto 1</td>
+            <td><img src="imagenes/galletas/galleta red velvet.jpeg" width="250" height="250"></td>
+            <td width="150">8.000 $</td>
+        </tr>
+        <tr>
+            <!--borro esta fila <td></td> y asi queda pareja-->
+            <td style="padding: 100px;">producto 2</td>
+            <td><img src="imagenes/galletas/trio galleta empacadas.jpeg" width="250" height="250"> </td>
+            <td>24.000 $</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td style="padding: 100px;">producto 3</td>
+            <td><img src="imagenes/galletas/trio de galleta.jpeg" width="250" height="250"> </td>
+            <td>24.000 $</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td style="padding: 100px;">producto 3</td>
+            <td><img src="imagenes/galletas/galleta red velvet.jpeg" width="250" height="250"> </td>
+            <td>24.000 $</td>
+        </tr>
+    </tbody>
+</table>
+<br>
+<hr>
+
+<table border="3">
+    <caption>COLSPAN</caption>
+    <thead>
+        <tr>
+            <!--FILAS-->
+            <th style="background-color: rgb(95, 183, 55);">ITEM</th>
+            <th style="background-color: blueviolet;">FOTO</th>
+            <th style="background-color:rgb(212, 25, 25);">PRECIO</th>
+        </tr>
+    </thead>
+    <tbody align="center">
+        <tr>
+            <td></td>
+            <td colspan="2">COLSPAN</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td style="padding:100px;"> producto 1</td>
+            <td><img src="imagenes/galletas/galleta red velvet.jpeg" width="250" height="250"></td>
+            <td width="150">8.000 $</td>
+        </tr>
+        <tr>
+            <td style="padding: 100px;">producto 2</td>
+            <td><img src="imagenes/galletas/trio galleta empacadas.jpeg" width="250" height="250"> </td>
+            <td>24.000 $</td>
+        </tr>
+        <tr>
+            <td style="padding: 100px;">producto 3</td>
+            <td><img src="imagenes/galletas/trio de galleta.jpeg" width="250" height="250"> </td>
+            <td>24.000 $</td>
+        </tr>
+    </tbody>
+</table>
+
+
+
+</html>

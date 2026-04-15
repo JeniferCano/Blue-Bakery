@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIOS</title>
+</head>
+<body>
+    
+</body>
+<!--CONFIGURACION DE FORMULARIOS-->
+<form action="" method="">
+    <label for="nombre">NOMBRE:</label>
+    <input type="texto" name="nombre" id="nombre">
+
+    <br>
+    <label for="identificacion">IDENTIFICACION:</label>
+    <input type="number" name="identificacion" id="identificacion">
+
+    <br>
+    <label for="correo electronico">CORREO ELECTRONICO:</label>
+    <input type="email" name="correo electronico" id="correo electronico">
+
+    <br><!--es Name y el ID es bautizar el label , si yo me paro en cual quier parte del Label me aparece la linea para escribir-->
+    <label for="contraseña">CONTRASEÑA:</label>
+    <input type="password" name="nombre" id="nombre">
+
+    <br>
+    <!--CUANDO DEBAMOS ESCOGER SOLO UNA OPCION EJEMPLO GENERO-->
+    <!--para escoger solo una opcion en el NAME colocamos el mismo nombre-->
+    <label>GENERO:</label>
+    <label for="masculino">MASCULINO</label>
+    <input type="radio" name="genero" id="masculino">
+
+    <label for="femenino">FEMENINO</label>
+    <input type="radio" name="genero" id="femenino">
+
+    <label for="otro">OTRO</label>
+    <input type="radio" name="genero" id="otro">
+
+    <br>
+    <br>
+    <input type="submit" value="ENVIAR">
+    <br>
+    <br>
+    <label>DEJA ALGUN COMENTARIO</label>
+    <!--para hacer mas grande el cuadro row:alto cols:Ancho-->
+    <form name="TextoComentario" id="TextoComentario"></form>
+    <textarea rows="10" cols="30"></textarea>
+    <br>
+    <label for="pais que escribe">Pais Que Escribe</label>
+    <select>
+        <option value="0">--SELECCIONE--</option>
+        <option value="1">COLOMBIA</option>
+        <option value="2">VENEZUELA</option>
+        <option value="3">PERU</option>
+    </select>
+</form>
+</html>

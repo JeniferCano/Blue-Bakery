@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Blue Bakery</title>
+
+</head>
+
+<h1><strong>BLUE BAKERY</strong></h1>
+<p>En Blue Bakery creemos que la repostería es una forma de crear momentos especiales. Elaboramos panes, tortas y
+    galletas artesanales con ingredientes de calidad, cuidando cada detalle para ofrecer sabores auténticos y frescos.
+    Nos
+    especializamos en galletas estilo New York, con textura suave por dentro y crujiente por fuera, y en delicados
+    macarons,reconocidos por su elegancia y variedad de sabores. Nuestro propósito es endulzar cada ocasión con
+    preparaciones que
+    combinan técnica, creatividad y amor por la panadería y la repostería.</p>
+<hr>
+<h2>DULZURA CON HUELLAS</h2>
+
+<body style="background-color:rgba(192, 243, 255, 0.62);">
+    <img src="imagenes/logo bluebakery.jpg" width="300" height="300">
+    <!--el hr es una linea horizontal-->
+    <hr>
+    <h2>Macarron</h2>
+    <p>El macarrón (o macaron) es un dulce francés refinado y colorido compuesto por dos galletas suaves y crujientes de
+        almendra, claras de huevo y azúcar, unidas por un relleno cremoso (ganache, mermelada o crema de mantequilla).
+        Se caracteriza por una superficie lisa, una base con "pie" o collar rugoso, y una textura exterior crocante con
+        interior tierno.</p>
+    <!--esto es para agregar un video-->
+    <video src="video/Video de batido.mp4" width="400" height="400" controls></video>
+    <hr>
+    <h2>Galletas tipo NewYork</h2>
+    <p>Estas galletas gruesas y deliciosas son famosas por su textura única : crujientes por fuera y un centro cálido y
+        cremoso. A diferencia de las galletas tradicionales, que pueden ser suaves o crujientes por dentro, las galletas
+        estilo
+        Levain ofrecen lo mejor de ambos mundos en cada bocado.</p>
+    <img src="imagenes/galletas/trio de galleta.jpeg" width="400">
+    <ol>
+        <li>Galleta Red velvet</li>
+        <li>Galleta Chocolate</li>
+        <li>Galleta Zanahoria</li>
+        <li>Galleta Pistacho</li>
+        <li>Torta Zanahoria</li>
+        <li>Torta de chocolate</li>
+    </ol>
+    <audio src="Audio/Andofa (remix) - @bigBen95 ft Ras Nativo, @GozeCollective.mp3" controls></audio>
+    <footer>Jenifer Alexandra cano perez</footer>
+    <footer>Jacanope@cesde.net</footer>
+    <footer>3043625658</footer>
+</body>
+<hr>
+
+<!--luego voy a realizar tablas, etiqueta table, border que es el tamaño del borde-->
+<!--luego para nombra el nombre de la tabla utilizo la etiqueta caption-->
+<!--necesito crear el cuerpo de la tabla con la THEAD-->
+<!--para colocarle nombre a cada columna o fila utilizo tr para poder colocar nombres TH FILAS, TD COLUMNAS-->
+<!--PARA CREAR COLUM Y FILAS RAPIDAS ESCRIBO table>tr*4>td*3-->
+
+<table border="1" width="200">
+    <caption>PRODUCTOS</caption>
+    <thead>
+        <tr>
+            <!--FILAS-->
+            <th>ITEM</th>
+            <th>FOTO</th>
+            <th style="padding: 15px;">PRECIO</th>
+        </tr>
+
+    </thead>
+    <tbody>
+        <tr>
+            <td style="padding:100px;"> producto 1</td>
+            <td><img src="imagenes/galletas/galleta red velvet.jpeg" width="400" height="300"></td>
+            <td>8.000 $</td>
+        </tr>
+        <tr>
+            <td >producto 2</td>
+            <td><img src="imagenes/galletas/trio galleta empacadas.jpeg" width="400" height="300"> </td>
+            <td>24.000 $</td>
+        </tr>
+        <tr>
+            <td>producto 3</td>
+            <td><img src="imagenes/galletas/trio de galleta.jpeg" width="400" height="300"> </td>
+            <td>24.000 $</td>
+        </tr>
+
+    </tbody>
+</table>
+<br>
+<!--CONFIGURACION DE FORMULARIOS-->
+<form action="" method="">
+    <label for="nombre">NOMBRE:</label>
+    <input type="texto" name="nombre" id="nombre">
+
+    <br>
+    <label for="identificacion">IDENTIFICACION:</label>
+    <input type="number" name="identificacion" id="identificacion">
+
+    <br>
+    <label for="correo electronico">CORREO ELECTRONICO:</label>
+    <input type="email" name="correo electronico" id="correo electronico">
+
+    <br><!--es Name y el ID es bautizar el label , si yo me paro en cual quier parte del Label me aparece la linea para escribir-->
+    <label for="contraseña">CONTRASEÑA:</label>
+    <input type="password" name="nombre" id="nombre">
+
+    <br>
+    <!--CUANDO DEBAMOS ESCOGER SOLO UNA OPCION EJEMPLO GENERO-->
+    <!--para escoger solo una opcion en el NAME colocamos el mismo nombre-->
+    <label>GENERO:</label>
+    <label for="masculino">MASCULINO</label>
+    <input type="radio" name="genero" id="masculino">
+
+    <label for="femenino">FEMENINO</label>
+    <input type="radio" name="genero" id="femenino">
+
+    <label for="otro">OTRO</label>
+    <input type="radio" name="genero" id="otro">
+
+    <br>
+    <br>
+    <input type="submit" value="ENVIAR">
+    <br>
+    <br>
+    <label>DEJA ALGUN COMENTARIO</label>
+    <!--para hacer mas grande el cuadro row:alto cols:Ancho-->
+    <form name="TextoComentario" id="TextoComentario"></form>
+    <textarea rows="10" cols="30"></textarea>
+    <br>
+    <label for="pais que escribe">Pais Que Escribe</label>
+    <select>
+        <option value="0">--SELECCIONE--</option>
+        <option value="1">COLOMBIA</option>
+        <option value="2">VENEZUELA</option>
+        <option value="3">PERU</option>
+    </select>
+
+
+
+</form>
+
+
+
+
+
+</html>
